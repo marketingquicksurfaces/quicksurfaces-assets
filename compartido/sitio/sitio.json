@@ -1,0 +1,125 @@
+{
+ "_info": "Contenido del sitio. En el admin: Sitio web › \"Cargar del repositorio\".",
+ "media": [
+  {
+   "key": "hero",
+   "url": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/hero.webp",
+   "alt": "Waterproof SPC floor in a modern living room"
+  },
+  {
+   "key": "stairsFeature",
+   "url": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/escaleras.webp",
+   "alt": "One-piece SPC stair treads matched to the floor"
+  }
+ ],
+ "testimonials": [
+  {
+   "id": "test-world-of-cycling-miami",
+   "cliente": "World of Cycling Miami",
+   "tipo": "Commercial Client",
+   "ubicacion": "Miami, FL",
+   "rating": 5,
+   "texto": "Outstanding luxury vinyl flooring quality and professional craftsmanship in every showroom detail.",
+   "proyectoNombre": "Commercial Showroom",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-01-cycling.webp",
+   "active": true,
+   "sort": 10
+  },
+  {
+   "id": "test-divermansion-miami",
+   "cliente": "Divermansion Miami",
+   "tipo": "Commercial Client",
+   "ubicacion": "Miami, FL",
+   "rating": 5,
+   "texto": "The XL Pulse vinyl planks exceeded our expectations in durability and aesthetics under heavy traffic.",
+   "proyectoNombre": "XL Pulse Planks",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-02-divermansion.webp",
+   "active": true,
+   "sort": 20
+  },
+  {
+   "id": "test-freddy-romero",
+   "cliente": "Freddy Romero",
+   "tipo": "Homeowner",
+   "ubicacion": "Homestead, FL",
+   "rating": 5,
+   "texto": "Flawless 2nd floor installation and the 15 custom stairs look seamless with zero overlap.",
+   "proyectoNombre": "2nd Floor & Stairs",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-03-freddy.webp",
+   "active": true,
+   "sort": 30
+  },
+  {
+   "id": "test-januel-design",
+   "cliente": "Januel Design",
+   "tipo": "Design Studio",
+   "ubicacion": "Miami, FL",
+   "rating": 5,
+   "texto": "EIR synchronous embossed textures and modern tones ideal for contemporary residential projects.",
+   "proyectoNombre": "Design & Finishes",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-04-januel.webp",
+   "active": true,
+   "sort": 40
+  },
+  {
+   "id": "test-lorena-ramos",
+   "cliente": "Lorena Ramos",
+   "tipo": "Siena Reserve Homeowner",
+   "ubicacion": "Siena Reserve",
+   "rating": 5,
+   "texto": "The transformation in our Siena Reserve home was incredible with samples brought directly to our door.",
+   "proyectoNombre": "Siena Reserve",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-05-lorena.webp",
+   "active": true,
+   "sort": 50
+  },
+  {
+   "id": "test-michael-diaz",
+   "cliente": "Michael Diaz",
+   "tipo": "Siena Reserve Homeowner",
+   "ubicacion": "Siena Reserve",
+   "rating": 5,
+   "texto": "I couldn't be happier with my new laminate flooring! It completely transformed the look of my home—modern, clean, and elegant.",
+   "proyectoNombre": "Siena Reserve",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-06-michael.webp",
+   "active": true,
+   "sort": 60
+  },
+  {
+   "id": "test-juan-de-maqua",
+   "cliente": "Juan De Maqua",
+   "tipo": "Commercial Client",
+   "ubicacion": "Homestead, FL",
+   "rating": 5,
+   "texto": "A wide variety of laminate flooring, colors, and grades (residential, commercial, and high-traffic). They also offer a variety of baseboards. Good prices and excellent service.",
+   "proyectoNombre": "Commercial Showroom",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-07-juan.webp",
+   "active": true,
+   "sort": 70
+  },
+  {
+   "id": "test-kick-off-soccer",
+   "cliente": "Kick Off Soccer",
+   "tipo": "Commercial Client",
+   "ubicacion": "Miami, FL",
+   "rating": 5,
+   "texto": "Outstanding Service and Quality! QuickSurfaces exceeded my expectations with their fantastic service and high-quality flooring. From start to finish, the process was smooth and professional.",
+   "proyectoNombre": "Commercial Showroom",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-08-kick.webp",
+   "active": true,
+   "sort": 80
+  },
+  {
+   "id": "test-douglas-hernandez",
+   "cliente": "Douglas Hernandez",
+   "tipo": "Siena Reserve Homeowner",
+   "ubicacion": "Siena Reserve",
+   "rating": 5,
+   "texto": "Their products are of excellent quality and their prices are unbeatable, but most importantly, the service, the personal touch, and the after-sales support are truly exceptional. I highly recommend them for your project.",
+   "proyectoNombre": "Siena Reserve",
+   "imagenProyecto": "https://raw.githubusercontent.com/marketingquicksurfaces/quicksurfaces-assets/main/compartido/sitio/testimonios/about-09-douglas.webp",
+   "active": true,
+   "sort": 90
+  }
+ ]
+}
